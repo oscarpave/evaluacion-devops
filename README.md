@@ -13,3 +13,6 @@ Genera `target/holamundo.jar`.
 java -jar target/holamundo.jar
 ```
 Después abrir http://localhost:8080
+
+## Para el commit de la parte 1
+
